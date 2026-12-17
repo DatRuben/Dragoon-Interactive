@@ -83,18 +83,25 @@ const projects: PortfolioProject[] = [
       'Samantha Matthews',
     ],
     highlights: [
-      'Character profiles and persistent character data',
-      'Grid inventory, equipment, and world-item systems',
-      'Centralized gameplay-state restrictions',
-      'Combat skills and resource systems',
+      'Character persistence and profile-based player data',
+      'Inventory, equipment, and world-item interaction systems',
+      'Combat skills, loadouts, and resource management',
+      'Reusable gameplay architecture for future expansion',
     ],
     media: [
+      {
+        type: 'image',
+        src: '/project-media/story-game/StoryGameDevelopment.png',
+        alt: 'Story Game gameplay scene showing the player character facing a Nightcrawler enemy in a forest environment',
+        caption:
+          'Gameplay scene showing skill attack, environment art, and UI',
+      },
       {
         type: 'image',
         src: '/project-media/story-game/StoryGameDevScene.png',
         alt: 'Story Game Unity development scene with character and creature models',
         caption:
-          'Unity development scene with player and enemy',
+          'Early development scene showcasing the player holding a weapon and a Nightcrawler enemy model in the Unity Editor.',
       },
     ],
   },
